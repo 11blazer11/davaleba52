@@ -1,0 +1,91 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ======================
+# Virtual Environment
+# ======================
+env/
+venv/
+ENV/
+.venv/
+
+# ======================
+# Django
+# ======================
+*.log
+*.pot
+*.pyc
+db.sqlite3
+media/
+staticfiles/
+local_settings.py
+
+# Django migrations (optional if you want clean repo)
+# Uncomment if needed:
+# */migrations/*.py
+# */migrations/*.pyc
+# !*/migrations/__init__.py
+
+# ======================
+# Celery / Redis
+# ======================
+celerybeat-schedule
+celerybeat.pid
+
+# ======================
+# Environment variables
+# ======================
+.env
+.env.*
+!.env.example
+
+# ======================
+# IDEs
+# ======================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Logs
+# ======================
+logs/
+*.log
+
+# ======================
+# pytest / testing
+# ======================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ======================
+# Node (if frontend exists)
+# ======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ======================
+# Celery results backend cache (if local)
+# ======================
+celery-results.sqlite3
